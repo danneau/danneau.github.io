@@ -11,6 +11,7 @@ menu:
 
 projects:
 - {name: 'Honors Thesis',   url: 'honorsthesis'}
+- {name: 'City of Naperville', url: 'cityofnaperville'}
 
 #-------------------------------
 # Contact Section
