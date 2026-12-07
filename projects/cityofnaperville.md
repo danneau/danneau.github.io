@@ -8,5 +8,6 @@ Over the summer of 2026 I worked for the City of Naperville's Transportation Dep
 ## Maps
 <img src="{{ '/assets/img/projects/Schools/EllsworthTCP.jpg' | relative_url }}"
      alt="Ellsworth Elementary School traffic control plan">
-![Ellsworth Elementary School Walk Routes]({{ 'assets/img/projects/Schools/Ellsworth.jpg' | relative_url }})
+<img src="{{ '/assets/img/projects/Schools/Ellsworth.jpg' | relative_url }}"
+     alt="Ellsworth Elementary School traffic control plan">
 Theses maps are going to eventually be added to the City of Naperville website (Not on there yet as of 12/7/26), and provide key details for parents of kids. I was unable to finish all walkroutes for all schools
