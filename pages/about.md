@@ -12,3 +12,4 @@ Currently I am an MS GIS student at Clark University planning on graduating in M
 
 <p><a href="{{ '/assets/files/Daniel_Neau_Resume.pdf' | relative_url }}">Download my resume (PDF)</a></p>
 
+VISIBLE TEST LINE
